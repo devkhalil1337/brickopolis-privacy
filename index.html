@@ -23,17 +23,26 @@
 <p><strong>App:</strong> Brickopolis: Block Puzzle City (package <code>com.brickopolis.blockpuzzle</code>)</p>
 <p><strong>Developer:</strong> devkhalil1337</p>
 <p><strong>Contact:</strong> <a href="mailto:devkhalil1337@gmail.com">devkhalil1337@gmail.com</a></p>
-<p><strong>Last updated:</strong> 27 November 2026</p>
+<p><strong>Last updated:</strong> 28 November 2026</p>
 </div>
 
 <h2>Summary</h2>
-<p>Brickopolis is a block-puzzle game. We do not ask you to create an account and we do not collect your name, email or contacts. Your game progress is stored only on your device. The game shows ads through Google AdMob, and Google's ad SDK collects some data to show and measure those ads, as described below. The game also offers a single optional one-time purchase ("Remove Ads"), handled by Google Play's billing system.</p>
+<p>Brickopolis is a block-puzzle game. We do not ask you to create an account and we do not collect your name, email or contacts. Your game progress is stored only on your device. The game shows ads through Google AdMob, and Google's ad SDK collects some data to show and measure those ads, as described below. The game uses Google Firebase Analytics to understand how the game is used (anonymous usage data, no account). The game also offers a single optional one-time purchase ("Remove Ads"), handled by Google Play's billing system.</p>
 
 <h2>Information the game itself stores</h2>
 <ul>
 <li><strong>Game progress</strong> (your score, bricks, city buildings, the run in progress, your sound/haptics settings, and whether you have bought "Remove Ads") is saved <strong>only on your device</strong> (local storage). It is not uploaded to us or anyone else. Removing the app deletes it.</li>
-<li>The game keeps a small local activity log on your device (how long sessions last, lines cleared, buildings built) to help tune the game. <strong>This file stays on your device and is not sent to any server or to us.</strong></li>
+<li>The game keeps a small local activity log on your device (how long sessions last, lines cleared, buildings built) to help tune the game. <strong>This file stays on your device.</strong> Separately, the game sends anonymous usage events to Google Firebase Analytics, as described in the next section.</li>
 </ul>
+
+<h2>Analytics (Google Firebase Analytics)</h2>
+<p>The game uses <strong>Google Firebase Analytics</strong> to count installs and sessions and to see how the game is played (for example how many runs are played, how far a run goes, whether ads, daily rewards, buildings or the Remove Ads purchase are used). We do not send your name, email, account or payment details. Firebase Analytics may collect:</p>
+<ul>
+<li>a random <strong>app-instance / installation ID</strong> that Firebase creates for this installation,</li>
+<li>the <strong>Advertising ID</strong>, only where the ad-related consent choices allow it,</li>
+<li>the usage events above, plus automatic data such as device model, operating system and app version, language, country or approximate location derived from your IP address, and how the app was installed.</li>
+</ul>
+<p>Where the law requires consent (such as the EEA, the UK or Switzerland), analytics is <strong>switched on only after you give consent</strong> in the consent form, and nothing is sent before that. If you later withdraw consent, it is switched off again. Firebase keeps this data for 2 months by default. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 
 <h2>Ads (Google AdMob)</h2>
 <p>The game uses <strong>Google AdMob</strong> (Google Mobile Ads SDK) to show optional rewarded ads you can choose to watch (to revive a run or to double a daily reward) and occasional interstitial ads between runs. To serve and measure ads, Google may collect and process data such as:</p>
@@ -51,7 +60,7 @@
 <p>On first launch the game uses <strong>Google's User Messaging Platform (UMP)</strong> to handle privacy consent. If you are in a region that requires it (such as the EEA, the UK or Switzerland), you will see a consent form and your choice is respected. Where consent is not required, no form is shown. The <strong>Settings &gt; Privacy</strong> button inside the game opens this policy. You can reset or delete your Advertising ID at any time from your device settings (see "Your choices" below).</p>
 
 <h2>What we (the developer) collect directly</h2>
-<p><strong>Nothing.</strong> We operate no server for this game, we have no account system, and we receive no personal data from the app. Any data collection comes from Google's ad SDK, or from Google Play's billing system for a purchase, as described above &mdash; not from us. We never receive your payment details.</p>
+<p>We operate no server for this game, we have no account system, and we receive no name, email or contact data from the app. Data collection comes from Google's ad SDK, from Google Firebase Analytics (anonymous usage events and a random installation ID, shown to us as reports), and from Google Play's billing system for a purchase, as described above. We never receive your payment details.</p>
 
 <h2>Children</h2>
 <p>This app is <strong>not directed at children</strong> and we do not knowingly collect data from children. It is intended for players aged 13 and over.</p>
@@ -59,7 +68,7 @@
 <h2>Your choices</h2>
 <ul>
 <li>You can reset or delete your <strong>Advertising ID</strong> in your device settings (Settings &gt; Google &gt; Ads).</li>
-<li>If you are in a region where a consent form was shown, your choice there governs personalised ads.</li>
+<li>If you are in a region where a consent form was shown, your choice there governs personalised ads and analytics, and you can change it later from the game's privacy options where they are offered.</li>
 <li>You can remove all local game data by uninstalling the app.</li>
 </ul>
 
